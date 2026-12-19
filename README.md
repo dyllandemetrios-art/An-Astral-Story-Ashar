@@ -12,7 +12,7 @@ Le joueur incarne **Kaal'varis Dorn**, ancien messager du Conseil pléiadien, au
 
 Avec le soutien radio de la capitaine **Amara Solvik**, les fugitifs doivent ouvrir un passage et libérer une escadrille captive. L'action raconte la naissance d'un collectif : les Exilés d'Ashar.
 
-## Mon rôle de technical game designer
+## Mon rôle de game designer
 
 Mon travail consiste à transformer une intention de jeu en comportements observables, en paramètres réglables et en critères de validation.
 
